@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phadora-e"
+dynamic = ["version"]
+description = "Elastic constants and dislocation contrast factors of high-order alloys from low-order first-principles data"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "GPL-3.0-only"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.txt"]
+dependencies = ["numpy>=1.26", "torch>=2.1", "scikit-learn>=1.4", "joblib>=1.3", "openpyxl>=3.1"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+phadora-e = "phadora_e.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "phadora_e.__version__" }
+
+[tool.setuptools]
+packages = ["phadora_e", "phadora_e.third_party", "phadora_e.third_party.disco"]
+
+[tool.setuptools.package-data]
+phadora_e = ["resources/*.json", "third_party/disco/LICENSE"]

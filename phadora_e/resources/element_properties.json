@@ -1,0 +1,792 @@
+{
+ "Ag": {
+  "Z": 47,
+  "period": 5.0,
+  "Column": 11,
+  "r_A": 1.44,
+  "chi": 1.93,
+  "VEC": 11.0,
+  "NValence_Magpie": 11.0,
+  "Tm_K": 1234.93
+ },
+ "Al": {
+  "Z": 13,
+  "period": 3.0,
+  "Column": 13,
+  "r_A": 1.41,
+  "chi": 1.61,
+  "VEC": 3.0,
+  "NValence_Magpie": 3.0,
+  "Tm_K": 933.47
+ },
+ "As": {
+  "Z": 33,
+  "period": 4.0,
+  "Column": 15,
+  "r_A": 1.15,
+  "chi": 2.18,
+  "VEC": 5.0,
+  "NValence_Magpie": 15.0,
+  "Tm_K": 1090.0
+ },
+ "Au": {
+  "Z": 79,
+  "period": 6.0,
+  "Column": 11,
+  "r_A": 1.43,
+  "chi": 2.54,
+  "VEC": 11.0,
+  "NValence_Magpie": 25.0,
+  "Tm_K": 1337.33
+ },
+ "B": {
+  "Z": 5,
+  "period": 2.0,
+  "Column": 13,
+  "r_A": 0.88,
+  "chi": 2.04,
+  "VEC": 3.0,
+  "NValence_Magpie": 3.0,
+  "Tm_K": 2348.0
+ },
+ "Ba": {
+  "Z": 56,
+  "period": 6.0,
+  "Column": 2,
+  "r_A": 2.23,
+  "chi": 0.89,
+  "VEC": 2.0,
+  "NValence_Magpie": 2.0,
+  "Tm_K": 1000.0
+ },
+ "Be": {
+  "Z": 4,
+  "period": 2.0,
+  "Column": 2,
+  "r_A": 1.12,
+  "chi": 1.57,
+  "VEC": 2.0,
+  "NValence_Magpie": 2.0,
+  "Tm_K": 1560.0
+ },
+ "Bi": {
+  "Z": 83,
+  "period": 6.0,
+  "Column": 15,
+  "r_A": 1.62,
+  "chi": 2.02,
+  "VEC": 5.0,
+  "NValence_Magpie": 29.0,
+  "Tm_K": 544.4
+ },
+ "C": {
+  "Z": 6,
+  "period": 2.0,
+  "Column": 14,
+  "r_A": 0.77,
+  "chi": 2.55,
+  "VEC": 4.0,
+  "NValence_Magpie": 4.0,
+  "Tm_K": 3823.0
+ },
+ "Ca": {
+  "Z": 20,
+  "period": 4.0,
+  "Column": 2,
+  "r_A": 2.01,
+  "chi": 1.0,
+  "VEC": 2.0,
+  "NValence_Magpie": 2.0,
+  "Tm_K": 1115.0
+ },
+ "Cd": {
+  "Z": 48,
+  "period": 5.0,
+  "Column": 12,
+  "r_A": 1.57,
+  "chi": 1.69,
+  "VEC": 12.0,
+  "NValence_Magpie": 12.0,
+  "Tm_K": 594.22
+ },
+ "Ce": {
+  "Z": 58,
+  "period": 6.0,
+  "Column": 3,
+  "r_A": 1.82,
+  "chi": 1.12,
+  "VEC": 4.0,
+  "NValence_Magpie": 4.0,
+  "Tm_K": 1071.0
+ },
+ "Co": {
+  "Z": 27,
+  "period": 4.0,
+  "Column": 9,
+  "r_A": 1.25,
+  "chi": 1.88,
+  "VEC": 9.0,
+  "NValence_Magpie": 9.0,
+  "Tm_K": 1768.0
+ },
+ "Cr": {
+  "Z": 24,
+  "period": 4.0,
+  "Column": 6,
+  "r_A": 1.3,
+  "chi": 1.66,
+  "VEC": 6.0,
+  "NValence_Magpie": 6.0,
+  "Tm_K": 2180.0
+ },
+ "Cs": {
+  "Z": 55,
+  "period": 6.0,
+  "Column": 1,
+  "r_A": 2.64,
+  "chi": 0.79,
+  "VEC": 1.0,
+  "NValence_Magpie": 1.0,
+  "Tm_K": 301.59
+ },
+ "Cu": {
+  "Z": 29,
+  "period": 4.0,
+  "Column": 11,
+  "r_A": 1.26,
+  "chi": 1.9,
+  "VEC": 11.0,
+  "NValence_Magpie": 11.0,
+  "Tm_K": 1357.77
+ },
+ "Dy": {
+  "Z": 66,
+  "period": 6.0,
+  "Column": 3,
+  "r_A": 1.75,
+  "chi": 1.22,
+  "VEC": 12.0,
+  "NValence_Magpie": 12.0,
+  "Tm_K": 1685.0
+ },
+ "Er": {
+  "Z": 68,
+  "period": 6.0,
+  "Column": 3,
+  "r_A": 1.75,
+  "chi": 1.24,
+  "VEC": 14.0,
+  "NValence_Magpie": 14.0,
+  "Tm_K": 1770.0
+ },
+ "Eu": {
+  "Z": 63,
+  "period": 6.0,
+  "Column": 3,
+  "r_A": 1.96,
+  "chi": 1.185,
+  "VEC": 9.0,
+  "NValence_Magpie": 9.0,
+  "Tm_K": 1095.0
+ },
+ "Fe": {
+  "Z": 26,
+  "period": 4.0,
+  "Column": 8,
+  "r_A": 1.25,
+  "chi": 1.83,
+  "VEC": 8.0,
+  "NValence_Magpie": 8.0,
+  "Tm_K": 1811.0
+ },
+ "Ga": {
+  "Z": 31,
+  "period": 4.0,
+  "Column": 13,
+  "r_A": 1.34,
+  "chi": 1.81,
+  "VEC": 3.0,
+  "NValence_Magpie": 13.0,
+  "Tm_K": 302.91
+ },
+ "Gd": {
+  "Z": 64,
+  "period": 6.0,
+  "Column": 3,
+  "r_A": 1.76,
+  "chi": 1.2,
+  "VEC": 10.0,
+  "NValence_Magpie": 10.0,
+  "Tm_K": 1586.0
+ },
+ "Ge": {
+  "Z": 32,
+  "period": 4.0,
+  "Column": 14,
+  "r_A": 1.14,
+  "chi": 2.01,
+  "VEC": 4.0,
+  "NValence_Magpie": 14.0,
+  "Tm_K": 1211.4
+ },
+ "Hf": {
+  "Z": 72,
+  "period": 6.0,
+  "Column": 4,
+  "r_A": 1.58,
+  "chi": 1.3,
+  "VEC": 4.0,
+  "NValence_Magpie": 18.0,
+  "Tm_K": 2506.0
+ },
+ "Hg": {
+  "Z": 80,
+  "period": 6.0,
+  "Column": 12,
+  "r_A": 1.52,
+  "chi": 2.0,
+  "VEC": 12.0,
+  "NValence_Magpie": 26.0,
+  "Tm_K": 234.32
+ },
+ "Ho": {
+  "Z": 67,
+  "period": 6.0,
+  "Column": 3,
+  "r_A": 1.77,
+  "chi": 1.23,
+  "VEC": 13.0,
+  "NValence_Magpie": 13.0,
+  "Tm_K": 1747.0
+ },
+ "In": {
+  "Z": 49,
+  "period": 5.0,
+  "Column": 13,
+  "r_A": 1.55,
+  "chi": 1.78,
+  "VEC": 3.0,
+  "NValence_Magpie": 13.0,
+  "Tm_K": 429.75
+ },
+ "Ir": {
+  "Z": 77,
+  "period": 6.0,
+  "Column": 9,
+  "r_A": 1.36,
+  "chi": 2.2,
+  "VEC": 9.0,
+  "NValence_Magpie": 23.0,
+  "Tm_K": 2739.0
+ },
+ "K": {
+  "Z": 19,
+  "period": 4.0,
+  "Column": 1,
+  "r_A": 2.3,
+  "chi": 0.82,
+  "VEC": 1.0,
+  "NValence_Magpie": 1.0,
+  "Tm_K": 336.53
+ },
+ "La": {
+  "Z": 57,
+  "period": 6.0,
+  "Column": 3,
+  "r_A": 1.87,
+  "chi": 1.1,
+  "VEC": 3.0,
+  "NValence_Magpie": 3.0,
+  "Tm_K": 1193.0
+ },
+ "Li": {
+  "Z": 3,
+  "period": 2.0,
+  "Column": 1,
+  "r_A": 1.52,
+  "chi": 0.98,
+  "VEC": 1.0,
+  "NValence_Magpie": 1.0,
+  "Tm_K": 453.69
+ },
+ "Lu": {
+  "Z": 71,
+  "period": 6.0,
+  "Column": 3,
+  "r_A": 1.75,
+  "chi": 1.27,
+  "VEC": 17.0,
+  "NValence_Magpie": 17.0,
+  "Tm_K": 1936.0
+ },
+ "Mg": {
+  "Z": 12,
+  "period": 3.0,
+  "Column": 2,
+  "r_A": 1.6,
+  "chi": 1.31,
+  "VEC": 2.0,
+  "NValence_Magpie": 2.0,
+  "Tm_K": 923.0
+ },
+ "Mn": {
+  "Z": 25,
+  "period": 4.0,
+  "Column": 7,
+  "r_A": 1.32,
+  "chi": 1.55,
+  "VEC": 7.0,
+  "NValence_Magpie": 7.0,
+  "Tm_K": 1519.0
+ },
+ "Mo": {
+  "Z": 42,
+  "period": 5.0,
+  "Column": 6,
+  "r_A": 1.39,
+  "chi": 2.16,
+  "VEC": 6.0,
+  "NValence_Magpie": 6.0,
+  "Tm_K": 2896.0
+ },
+ "N": {
+  "Z": 7,
+  "period": 2.0,
+  "Column": 15,
+  "r_A": 0.72,
+  "chi": 3.04,
+  "VEC": 5.0,
+  "NValence_Magpie": 5.0,
+  "Tm_K": 63.05
+ },
+ "Na": {
+  "Z": 11,
+  "period": 3.0,
+  "Column": 1,
+  "r_A": 1.8,
+  "chi": 0.93,
+  "VEC": 1.0,
+  "NValence_Magpie": 1.0,
+  "Tm_K": 370.87
+ },
+ "Nb": {
+  "Z": 41,
+  "period": 5.0,
+  "Column": 5,
+  "r_A": 1.43,
+  "chi": 1.6,
+  "VEC": 5.0,
+  "NValence_Magpie": 5.0,
+  "Tm_K": 2750.0
+ },
+ "Nd": {
+  "Z": 60,
+  "period": 6.0,
+  "Column": 3,
+  "r_A": 1.82,
+  "chi": 1.14,
+  "VEC": 6.0,
+  "NValence_Magpie": 6.0,
+  "Tm_K": 1294.0
+ },
+ "Ni": {
+  "Z": 28,
+  "period": 4.0,
+  "Column": 10,
+  "r_A": 1.26,
+  "chi": 1.91,
+  "VEC": 10.0,
+  "NValence_Magpie": 10.0,
+  "Tm_K": 1728.0
+ },
+ "Np": {
+  "Z": 93,
+  "period": 7.0,
+  "Column": 3,
+  "r_A": 1.75,
+  "chi": 1.36,
+  "VEC": 7.0,
+  "NValence_Magpie": 7.0,
+  "Tm_K": 917.0
+ },
+ "O": {
+  "Z": 8,
+  "period": 2.0,
+  "Column": 16,
+  "r_A": 0.64,
+  "chi": 3.44,
+  "VEC": 6.0,
+  "NValence_Magpie": 6.0,
+  "Tm_K": 54.8
+ },
+ "Os": {
+  "Z": 76,
+  "period": 6.0,
+  "Column": 8,
+  "r_A": 1.35,
+  "chi": 2.2,
+  "VEC": 8.0,
+  "NValence_Magpie": 22.0,
+  "Tm_K": 3306.0
+ },
+ "P": {
+  "Z": 15,
+  "period": 3.0,
+  "Column": 15,
+  "r_A": 1.02,
+  "chi": 2.19,
+  "VEC": 5.0,
+  "NValence_Magpie": 5.0,
+  "Tm_K": 317.3
+ },
+ "Pa": {
+  "Z": 91,
+  "period": 7.0,
+  "Column": 3,
+  "r_A": 1.65,
+  "chi": 1.5,
+  "VEC": 5.0,
+  "NValence_Magpie": 5.0,
+  "Tm_K": 1845.0
+ },
+ "Pb": {
+  "Z": 82,
+  "period": 6.0,
+  "Column": 14,
+  "r_A": 1.74,
+  "chi": 2.33,
+  "VEC": 4.0,
+  "NValence_Magpie": 28.0,
+  "Tm_K": 600.61
+ },
+ "Pd": {
+  "Z": 46,
+  "period": 5.0,
+  "Column": 10,
+  "r_A": 1.42,
+  "chi": 2.2,
+  "VEC": 10.0,
+  "NValence_Magpie": 10.0,
+  "Tm_K": 1828.05
+ },
+ "Pm": {
+  "Z": 61,
+  "period": 6.0,
+  "Column": 3,
+  "r_A": 1.85,
+  "chi": 1.155,
+  "VEC": 7.0,
+  "NValence_Magpie": 7.0,
+  "Tm_K": 1373.0
+ },
+ "Po": {
+  "Z": 84,
+  "period": 6.0,
+  "Column": 16,
+  "r_A": 1.68,
+  "chi": 2.0,
+  "VEC": 6.0,
+  "NValence_Magpie": 30.0,
+  "Tm_K": 527.0
+ },
+ "Pr": {
+  "Z": 59,
+  "period": 6.0,
+  "Column": 3,
+  "r_A": 1.83,
+  "chi": 1.13,
+  "VEC": 5.0,
+  "NValence_Magpie": 5.0,
+  "Tm_K": 1204.0
+ },
+ "Pt": {
+  "Z": 78,
+  "period": 6.0,
+  "Column": 10,
+  "r_A": 1.39,
+  "chi": 2.28,
+  "VEC": 10.0,
+  "NValence_Magpie": 24.0,
+  "Tm_K": 2041.4
+ },
+ "Pu": {
+  "Z": 94,
+  "period": 7.0,
+  "Column": 3,
+  "r_A": 1.75,
+  "chi": 1.28,
+  "VEC": 8.0,
+  "NValence_Magpie": 8.0,
+  "Tm_K": 913.0
+ },
+ "Rb": {
+  "Z": 37,
+  "period": 5.0,
+  "Column": 1,
+  "r_A": 2.44,
+  "chi": 0.82,
+  "VEC": 1.0,
+  "NValence_Magpie": 1.0,
+  "Tm_K": 312.46
+ },
+ "Re": {
+  "Z": 75,
+  "period": 6.0,
+  "Column": 7,
+  "r_A": 1.37,
+  "chi": 1.9,
+  "VEC": 7.0,
+  "NValence_Magpie": 21.0,
+  "Tm_K": 3459.0
+ },
+ "Rh": {
+  "Z": 45,
+  "period": 5.0,
+  "Column": 9,
+  "r_A": 1.32,
+  "chi": 2.28,
+  "VEC": 9.0,
+  "NValence_Magpie": 9.0,
+  "Tm_K": 2237.0
+ },
+ "Ru": {
+  "Z": 44,
+  "period": 5.0,
+  "Column": 8,
+  "r_A": 1.34,
+  "chi": 2.2,
+  "VEC": 8.0,
+  "NValence_Magpie": 8.0,
+  "Tm_K": 2607.0
+ },
+ "S": {
+  "Z": 16,
+  "period": 3.0,
+  "Column": 16,
+  "r_A": 1.03,
+  "chi": 2.58,
+  "VEC": 6.0,
+  "NValence_Magpie": 6.0,
+  "Tm_K": 388.36
+ },
+ "Sb": {
+  "Z": 51,
+  "period": 5.0,
+  "Column": 15,
+  "r_A": 1.55,
+  "chi": 2.05,
+  "VEC": 5.0,
+  "NValence_Magpie": 15.0,
+  "Tm_K": 903.78
+ },
+ "Sc": {
+  "Z": 21,
+  "period": 4.0,
+  "Column": 3,
+  "r_A": 1.62,
+  "chi": 1.36,
+  "VEC": 3.0,
+  "NValence_Magpie": 3.0,
+  "Tm_K": 1814.0
+ },
+ "Se": {
+  "Z": 34,
+  "period": 4.0,
+  "Column": 16,
+  "r_A": 1.18,
+  "chi": 2.55,
+  "VEC": 6.0,
+  "NValence_Magpie": 16.0,
+  "Tm_K": 494.0
+ },
+ "Si": {
+  "Z": 14,
+  "period": 3.0,
+  "Column": 14,
+  "r_A": 1.1,
+  "chi": 1.9,
+  "VEC": 4.0,
+  "NValence_Magpie": 4.0,
+  "Tm_K": 1687.0
+ },
+ "Sm": {
+  "Z": 62,
+  "period": 6.0,
+  "Column": 3,
+  "r_A": 1.85,
+  "chi": 1.17,
+  "VEC": 8.0,
+  "NValence_Magpie": 8.0,
+  "Tm_K": 1345.0
+ },
+ "Sn": {
+  "Z": 50,
+  "period": 5.0,
+  "Column": 14,
+  "r_A": 1.55,
+  "chi": 1.96,
+  "VEC": 4.0,
+  "NValence_Magpie": 14.0,
+  "Tm_K": 505.08
+ },
+ "Sr": {
+  "Z": 38,
+  "period": 5.0,
+  "Column": 2,
+  "r_A": 2.12,
+  "chi": 0.95,
+  "VEC": 2.0,
+  "NValence_Magpie": 2.0,
+  "Tm_K": 1050.0
+ },
+ "Ta": {
+  "Z": 73,
+  "period": 6.0,
+  "Column": 5,
+  "r_A": 1.45,
+  "chi": 1.5,
+  "VEC": 5.0,
+  "NValence_Magpie": 19.0,
+  "Tm_K": 3290.0
+ },
+ "Tb": {
+  "Z": 65,
+  "period": 6.0,
+  "Column": 3,
+  "r_A": 1.76,
+  "chi": 1.21,
+  "VEC": 11.0,
+  "NValence_Magpie": 11.0,
+  "Tm_K": 1629.0
+ },
+ "Tc": {
+  "Z": 43,
+  "period": 5.0,
+  "Column": 7,
+  "r_A": 1.36,
+  "chi": 1.9,
+  "VEC": 7.0,
+  "NValence_Magpie": 7.0,
+  "Tm_K": 2430.0
+ },
+ "Te": {
+  "Z": 52,
+  "period": 5.0,
+  "Column": 16,
+  "r_A": 1.4,
+  "chi": 2.1,
+  "VEC": 6.0,
+  "NValence_Magpie": 16.0,
+  "Tm_K": 722.66
+ },
+ "Th": {
+  "Z": 90,
+  "period": 7.0,
+  "Column": 3,
+  "r_A": 1.78,
+  "chi": 1.3,
+  "VEC": 4.0,
+  "NValence_Magpie": 4.0,
+  "Tm_K": 2023.0
+ },
+ "Ti": {
+  "Z": 22,
+  "period": 4.0,
+  "Column": 4,
+  "r_A": 1.42,
+  "chi": 1.54,
+  "VEC": 4.0,
+  "NValence_Magpie": 4.0,
+  "Tm_K": 1941.0
+ },
+ "Tl": {
+  "Z": 81,
+  "period": 6.0,
+  "Column": 13,
+  "r_A": 1.72,
+  "chi": 1.62,
+  "VEC": 3.0,
+  "NValence_Magpie": 27.0,
+  "Tm_K": 577.0
+ },
+ "Tm": {
+  "Z": 69,
+  "period": 6.0,
+  "Column": 3,
+  "r_A": 1.75,
+  "chi": 1.25,
+  "VEC": 15.0,
+  "NValence_Magpie": 15.0,
+  "Tm_K": 1818.0
+ },
+ "U": {
+  "Z": 92,
+  "period": 7.0,
+  "Column": 3,
+  "r_A": 1.58,
+  "chi": 1.38,
+  "VEC": 6.0,
+  "NValence_Magpie": 6.0,
+  "Tm_K": 1408.0
+ },
+ "V": {
+  "Z": 23,
+  "period": 4.0,
+  "Column": 5,
+  "r_A": 1.34,
+  "chi": 1.63,
+  "VEC": 5.0,
+  "NValence_Magpie": 5.0,
+  "Tm_K": 2183.0
+ },
+ "W": {
+  "Z": 74,
+  "period": 6.0,
+  "Column": 6,
+  "r_A": 1.35,
+  "chi": 2.36,
+  "VEC": 6.0,
+  "NValence_Magpie": 20.0,
+  "Tm_K": 3695.0
+ },
+ "Y": {
+  "Z": 39,
+  "period": 5.0,
+  "Column": 3,
+  "r_A": 1.79,
+  "chi": 1.22,
+  "VEC": 3.0,
+  "NValence_Magpie": 3.0,
+  "Tm_K": 1799.0
+ },
+ "Yb": {
+  "Z": 70,
+  "period": 6.0,
+  "Column": 3,
+  "r_A": 1.9,
+  "chi": 1.26,
+  "VEC": 16.0,
+  "NValence_Magpie": 16.0,
+  "Tm_K": 1092.0
+ },
+ "Zn": {
+  "Z": 30,
+  "period": 4.0,
+  "Column": 12,
+  "r_A": 1.4,
+  "chi": 1.65,
+  "VEC": 12.0,
+  "NValence_Magpie": 12.0,
+  "Tm_K": 692.68
+ },
+ "Zr": {
+  "Z": 40,
+  "period": 5.0,
+  "Column": 4,
+  "r_A": 1.58,
+  "chi": 1.33,
+  "VEC": 4.0,
+  "NValence_Magpie": 4.0,
+  "Tm_K": 2128.0
+ }
+}

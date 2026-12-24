@@ -1,0 +1,6 @@
+DISCO / cfactor
+    Location : phadora_e/third_party/disco (unmodified)
+    Upstream : https://github.com/PaoloScardi/DISCO
+    Reference: https://doi.org/10.1107/S1600576726007053
+    Licence  : GNU General Public License, version 3 (phadora_e/third_party/disco/LICENSE)
+    Use      : dislocation contrast factors from C11, C12 and C44

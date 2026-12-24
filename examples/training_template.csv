@@ -1,0 +1,4 @@
+record_id,phase,composition,C11_GPa,C12_GPa,C44_GPa,method_group,source,magnetism,temperature_K,pressure_GPa
+example-1,FCC,Ni:1,250,150,120,PAW,example,FM,,
+example-2,FCC,Co:0.5 Ni:0.5,240,150,130,CPA,example,PM,300,
+example-3,BCC,Nb:0.5 Ti:0.25 Zr:0.25,150,110,40,PAW,example,NM,,0
